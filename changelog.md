@@ -1,3 +1,6 @@
+# 1.1.0
+- Move saving to LevelEditorLayer::getLevelString instead of LevelEditorLayer::saveLevel (https://github.com/Alphalaneous/LevelStorageAPI/pull/2)
+
 # 1.1.0-beta.1
 - 2.2091 Support
 
